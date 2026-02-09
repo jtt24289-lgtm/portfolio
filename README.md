@@ -16,5 +16,5 @@ Indie game developer focused on horror and puzzle games,  with experience in rap
 - Indie animation series (in development)
 
 ## 🔗 Links
-- Itch.io: https://اسمك.itch.io
-- YouTube / Instagram: https://...
+- Joy Land's Steam Page: https://store.steampowered.com/app/2734830/Joy_Land/
+- Instagram: https://www.instagram.com/malek.mkc/
